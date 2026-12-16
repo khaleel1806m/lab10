@@ -1,11 +1,12 @@
+
 pipeline {
     agent any
 
     environment {
         REGISTRY = 'localhost:5000'
         IMAGE_NAME = 'anil-demo-app'
-        DOCKER = 'C:\Users\sagar\AppData\Local\Programs\DockerDesktop\resources\bin\docker'
-        PYTHON = 'python' 
+        DOCKER = 'C:/Users/sagar/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe'
+        PYTHON = 'python'
     }
 
     stages {
