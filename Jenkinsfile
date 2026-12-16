@@ -16,8 +16,8 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-                bat 'C:\Users\hullu\AppData\Local\Microsoft\WindowsApps\python.exe'
-                bat 'python app.py'
+                bat 'C:\\Users\\hullu\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe --version'
+                bat 'C:\\Users\\hullu\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe app.py'
             }
         }
 
@@ -36,7 +36,7 @@ pipeline {
 
     post {
         success {
-            echo "Pipeline succeeded! Image ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER} is available locally and in the registry."
+            echo "Pipeline succeeded!"
         }
     }
 }
