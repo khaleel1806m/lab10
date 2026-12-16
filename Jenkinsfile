@@ -16,8 +16,8 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-                bat 'C:\\Users\\hullu\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe --version'
-                bat 'C:\\Users\\hullu\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe app.py'
+                bat '"C:\\Users\\hullu\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe" --version'
+        bat '"C:\\Users\\hullu\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe" app.py'
             }
         }
 
